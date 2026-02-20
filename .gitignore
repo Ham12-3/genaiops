@@ -1,0 +1,7 @@
+# Unrelated archives
+stitch.zip
+stitch_extracted/
+
+# OS
+.DS_Store
+Thumbs.db
